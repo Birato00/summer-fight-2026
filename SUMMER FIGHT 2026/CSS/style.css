@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Space+Grotesk:wght@300..700&display=swap');
+
+body{
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.tecno {
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: "weight";
+  font-style: normal;
+}
+
+.text-aur{
+    color: #B8860B;
+}
+
+.bg-aur{
+    background-color: #B8860B;
+}
+
+.card{
+    width: 250px;
+    height: 500px;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.card img {
+    height: 80%;
+    border-radius: 20px 20px 0 0; 
+}
+
+/* Mantiene le card SEMPRE affiancate */
+.fazioni-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: nowrap;        /* NON andare a capo */
+}
+
+#carouselExampleAutoplaying {
+    height: 600px;
+    overflow: hidden; /* blocca lo sfalsamento */
+}
+
+#carouselExampleAutoplaying .carousel-item {
+    height: 100%; /* forza ogni slide ad avere la stessa altezza */
+}
+
+#carouselExampleAutoplaying .carousel-item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover; /* oppure contain */
+    display: block; /* evita glitch */
+}
+
+.footer {
+    text-align: center;
+    font-family: "Orbitron", sans-serif;
+}
+
+.footer .social-icons a {
+    font-size: 1.5rem;
+    transition: 0.3s;
+}
+
+.footer .social-icons a:hover {
+    color: #ffc107; /* giallo dorato */
+    transform: scale(1.2);
+}
+
+
+
+
+/* ============================
+   TABELLE UFC STYLE
+============================ */
+
+table {
+    width: 100% !important;
+    margin: 0 auto;
+    text-align: center;
+    border: 2px solid #d4af37 !important; /* oro */
+    border-radius: 10px;
+}
+
+thead th {
+    background-color: #000 !important;
+    color: #d4af37 !important; /* oro */
+    font-size: 1.3rem;
+    padding: 10px;
+}
+
+tbody td {
+    background-color: #111 !important;
+    color: white !important;
+    padding: 12px;
+    font-size: 1.2rem;
+}
+
+.training-card {
+    background: linear-gradient(135deg, #111 0%, #1c1c1c 100%);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.35);
+}
+
+.training-table {
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.training-table th,
+.training-table td {
+    border-color: rgba(212, 175, 55, 0.25);
+}
+
+.timer-btn {
+    min-width: 90px;
+    border-radius: 999px;
+}
+
+.check-btn {
+    text-decoration: none;
+}
+
+.check-icon {
+    font-size: 1.4rem;
+    color: #6c757d;
+    transition: color 0.2s ease;
+}
+
+.check-icon.text-success {
+    color: #28a745;
+}
+
+.recovery-timer {
+    font-size: 0.95rem;
+    color: #ffc107;
+    font-weight: 600;
+}
+
+.recovery-timer.active {
+    color: #ffdf70;
+}
+
